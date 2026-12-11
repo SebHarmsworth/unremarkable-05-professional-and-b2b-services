@@ -1,0 +1,77 @@
+{
+  "name": "Merebank Operations",
+  "tagline": "Practical operations advice for small teams",
+  "description": "Get help defining the problem, deciding what to change and planning how to carry it out.",
+  "theme": {
+    "preset": "ordered-professional"
+  },
+  "header_layout": "standard",
+  "footer_layout": "compact",
+  "mobile_call_bar": false,
+  "nav": [
+    {
+      "label": "Explore",
+      "children": [
+        {
+          "label": "Services",
+          "link": "/services/"
+        },
+        {
+          "label": "People",
+          "link": "/people/"
+        },
+        {
+          "label": "Fees",
+          "link": "/fees/"
+        },
+        {
+          "label": "Case studies",
+          "link": "/case-studies/"
+        },
+        {
+          "label": "Insights",
+          "link": "/insights/"
+        }
+      ]
+    },
+    {
+      "label": "Resources",
+      "link": "/resources/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Discuss a brief",
+    "link": "/contact/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Merebank Operations is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}
