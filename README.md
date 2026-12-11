@@ -2,6 +2,8 @@
 
 A fictional starting point for the professional and business services design family. Everything about Merebank Operations is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-05-professional-and-b2b-services/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-05-professional-and-b2b-services/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Merebank Operations home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Merebank Operations home page on a phone" width="22%">
