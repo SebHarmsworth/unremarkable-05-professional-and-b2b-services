@@ -1,0 +1,9 @@
+Sample project brief (fictional example from Merebank Operations)
+
+1. The problem in one sentence:
+2. Who is affected, and how many people:
+3. What has been tried already:
+4. What a good result looks like in 6 months (a number if you can):
+5. Who needs to agree before work starts:
+6. Budget range and ideal start date:
+7. Anything we should not touch:

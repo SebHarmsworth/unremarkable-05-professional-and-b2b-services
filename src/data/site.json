@@ -1,42 +1,42 @@
 {
   "name": "Merebank Operations",
-  "tagline": "Practical operations advice for small teams",
-  "description": "Get help defining the problem, deciding what to change and planning how to carry it out.",
+  "tagline": "Operations advice for owner-managed firms",
+  "description": "Merebank Operations helps owner-managed firms map how work really happens, decide what to change and hand it over so it sticks.",
   "theme": {
     "preset": "ordered-professional"
   },
   "header_layout": "standard",
   "footer_layout": "compact",
-  "mobile_call_bar": false,
+  "mobile_call_bar": true,
   "nav": [
     {
-      "label": "Explore",
+      "label": "Services",
+      "link": "/services/"
+    },
+    {
+      "label": "Case studies",
+      "link": "/case-studies/"
+    },
+    {
+      "label": "People",
+      "link": "/people/"
+    },
+    {
+      "label": "Fees",
+      "link": "/fees/"
+    },
+    {
+      "label": "Insights",
       "children": [
-        {
-          "label": "Services",
-          "link": "/services/"
-        },
-        {
-          "label": "People",
-          "link": "/people/"
-        },
-        {
-          "label": "Fees",
-          "link": "/fees/"
-        },
-        {
-          "label": "Case studies",
-          "link": "/case-studies/"
-        },
         {
           "label": "Insights",
           "link": "/insights/"
+        },
+        {
+          "label": "Resources",
+          "link": "/resources/"
         }
       ]
-    },
-    {
-      "label": "Resources",
-      "link": "/resources/"
     },
     {
       "label": "About",
@@ -48,10 +48,15 @@
     }
   ],
   "main_action": {
-    "label": "Discuss a brief",
+    "label": "Book a scoping call",
     "link": "/contact/"
   },
-  "contact": {},
+  "contact": {
+    "email": "hello@merebank-operations.example",
+    "phone": "0113 496 0142",
+    "address": "Unit 4, Quayside Works, Merebank, MB1 4QW",
+    "hours": "[fill in: opening hours | example: Monday to Friday, 9am to 5.30pm]"
+  },
   "footer": {
     "text": "Merebank Operations is a fictional example.",
     "columns": [
@@ -73,5 +78,50 @@
         ]
       }
     ]
-  }
+  },
+  "motion": "none",
+  "business": {
+    "type": "ProfessionalService",
+    "street_address": "Unit 4, Quayside Works",
+    "locality": "Merebank",
+    "postal_code": "MB1 4QW",
+    "country": "GB",
+    "hours": [
+      {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:30"
+      }
+    ],
+    "price_range": "££",
+    "legal": {
+      "registered_name": "[fill in: registered company name | example: Merebank Operations Limited]",
+      "company_number": "[fill in: Companies House number | example: 00000000]",
+      "registered_office": "[fill in: registered office address | example: Unit 4, Quayside Works, Merebank, MB1 4QW]",
+      "registered_in": "[fill in: place of registration | example: England and Wales]",
+      "vat_number": "[fill in: VAT number, or delete if not registered | example: GB 000 0000 00]",
+      "regulator": "[fill in: professional body you belong to, if any | example: Institute of Business Consulting (fictional body)]",
+      "registration_number": "[fill in: membership number | example: 000000]"
+    }
+  },
+  "areas": [
+    {
+      "label": "Merebank and the surrounding district"
+    },
+    {
+      "label": "Halewick and the Calder valley"
+    },
+    {
+      "label": "Northgate and Tern Bay"
+    },
+    {
+      "label": "On site anywhere within two hours' travel"
+    }
+  ]
 }

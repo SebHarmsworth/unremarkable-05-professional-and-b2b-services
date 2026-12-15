@@ -1,0 +1,8 @@
+Handover checklist (fictional example from Merebank Operations)
+
+[ ] Each new step has a named owner
+[ ] Each owner has been shown the step in person
+[ ] Written instructions fit on one page per role
+[ ] Old ways of working are switched off, not left running alongside
+[ ] One measure is chosen to show whether the change is holding
+[ ] A 90-day review is in the diary with the same people invited
